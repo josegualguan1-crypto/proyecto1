@@ -1,2 +1,5 @@
 Hola a todos  
 Bienvenidos a la Especialización de Desarrollo de Dispositivos Móviles
+Durante este curso vamos aprender cosas nuevas;
+todo lo necesario para aprender a crear aplicaciones para dispositivos moviles.
+exitos para todos!!!!
